@@ -1,0 +1,13 @@
+{
+ "duration_s": 60.846,
+ "flash": [152, 156],
+ "fps": 30,
+ "note": "1 hook steamer on reef rescue ships watching snow, 2 sailing from Skagway deck crowd mountains, 3 snow grounding on reef kick, 4 everyone kept aboard deck, 5 rescue vessels gather golden waiting, 6 luckily/unluckily golden hull tearing, 7 toy boat on rock in bathtub analogy, 8 storm lifts her off reef she sinks no people, 9 reef light memorial, 10 foremast memory memorial wreath dog sole survivor golden",
+ "shots": [
+  {"id": 1, "a": 0, "b": 152}, {"id": 2, "a": 152, "b": 375},
+  {"id": 3, "a": 375, "b": 571}, {"id": 4, "a": 571, "b": 733},
+  {"id": 5, "a": 733, "b": 894}, {"id": 6, "a": 894, "b": 1083},
+  {"id": 7, "a": 1083, "b": 1281}, {"id": 8, "a": 1281, "b": 1478},
+  {"id": 9, "a": 1478, "b": 1632}, {"id": 10, "a": 1632, "b": 1825}
+ ]
+}

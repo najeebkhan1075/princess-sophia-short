@@ -1,0 +1,1037 @@
+[
+ {
+  "word": "For",
+  "start": 0.0,
+  "end": 0.161
+ },
+ {
+  "word": "forty",
+  "start": 0.201,
+  "end": 0.442
+ },
+ {
+  "word": "hours,",
+  "start": 0.482,
+  "end": 0.764
+ },
+ {
+  "word": "rescue",
+  "start": 0.804,
+  "end": 1.086
+ },
+ {
+  "word": "ships",
+  "start": 1.126,
+  "end": 1.367
+ },
+ {
+  "word": "watched",
+  "start": 1.407,
+  "end": 1.729
+ },
+ {
+  "word": "the",
+  "start": 1.769,
+  "end": 1.93
+ },
+ {
+  "word": "Princess",
+  "start": 1.97,
+  "end": 2.333
+ },
+ {
+  "word": "Sophia",
+  "start": 2.373,
+  "end": 2.654
+ },
+ {
+  "word": "nearby,",
+  "start": 2.694,
+  "end": 3.016
+ },
+ {
+  "word": "but",
+  "start": 3.056,
+  "end": 3.217
+ },
+ {
+  "word": "the",
+  "start": 3.257,
+  "end": 3.418
+ },
+ {
+  "word": "sea",
+  "start": 3.458,
+  "end": 3.619
+ },
+ {
+  "word": "would",
+  "start": 3.659,
+  "end": 3.901
+ },
+ {
+  "word": "not",
+  "start": 3.941,
+  "end": 4.102
+ },
+ {
+  "word": "let",
+  "start": 4.142,
+  "end": 4.303
+ },
+ {
+  "word": "them",
+  "start": 4.343,
+  "end": 4.544
+ },
+ {
+  "word": "reach",
+  "start": 4.584,
+  "end": 4.825
+ },
+ {
+  "word": "her.",
+  "start": 4.865,
+  "end": 5.067
+ },
+ {
+  "word": "On",
+  "start": 5.067,
+  "end": 5.196
+ },
+ {
+  "word": "the",
+  "start": 5.236,
+  "end": 5.41
+ },
+ {
+  "word": "twenty-third",
+  "start": 5.45,
+  "end": 6.013
+ },
+ {
+  "word": "of",
+  "start": 6.053,
+  "end": 6.182
+ },
+ {
+  "word": "October,",
+  "start": 6.222,
+  "end": 6.612
+ },
+ {
+  "word": "nineteen",
+  "start": 6.652,
+  "end": 7.042
+ },
+ {
+  "word": "eighteen,",
+  "start": 7.082,
+  "end": 7.515
+ },
+ {
+  "word": "she",
+  "start": 7.555,
+  "end": 7.728
+ },
+ {
+  "word": "left",
+  "start": 7.768,
+  "end": 7.984
+ },
+ {
+  "word": "Skagway,",
+  "start": 8.024,
+  "end": 8.414
+ },
+ {
+  "word": "Alaska,",
+  "start": 8.454,
+  "end": 8.801
+ },
+ {
+  "word": "three",
+  "start": 8.841,
+  "end": 9.1
+ },
+ {
+  "word": "hours",
+  "start": 9.14,
+  "end": 9.4
+ },
+ {
+  "word": "late,",
+  "start": 9.44,
+  "end": 9.7
+ },
+ {
+  "word": "carrying",
+  "start": 9.74,
+  "end": 10.13
+ },
+ {
+  "word": "miners,",
+  "start": 10.17,
+  "end": 10.516
+ },
+ {
+  "word": "families,",
+  "start": 10.556,
+  "end": 10.989
+ },
+ {
+  "word": "and",
+  "start": 11.029,
+  "end": 11.202
+ },
+ {
+  "word": "crew",
+  "start": 11.242,
+  "end": 11.459
+ },
+ {
+  "word": "south",
+  "start": 11.499,
+  "end": 11.759
+ },
+ {
+  "word": "before",
+  "start": 11.799,
+  "end": 12.102
+ },
+ {
+  "word": "winter.",
+  "start": 12.142,
+  "end": 12.488
+ },
+ {
+  "word": "Snow",
+  "start": 12.488,
+  "end": 12.82
+ },
+ {
+  "word": "blinded",
+  "start": 12.86,
+  "end": 13.392
+ },
+ {
+  "word": "the",
+  "start": 13.432,
+  "end": 13.698
+ },
+ {
+  "word": "Lynn",
+  "start": 13.738,
+  "end": 14.07
+ },
+ {
+  "word": "Canal.",
+  "start": 14.11,
+  "end": 14.575
+ },
+ {
+  "word": "Off",
+  "start": 14.575,
+  "end": 14.727
+ },
+ {
+  "word": "course",
+  "start": 14.767,
+  "end": 15.033
+ },
+ {
+  "word": "by",
+  "start": 15.073,
+  "end": 15.187
+ },
+ {
+  "word": "more",
+  "start": 15.227,
+  "end": 15.417
+ },
+ {
+  "word": "than",
+  "start": 15.457,
+  "end": 15.647
+ },
+ {
+  "word": "a",
+  "start": 15.687,
+  "end": 15.763
+ },
+ {
+  "word": "mile,",
+  "start": 15.803,
+  "end": 16.031
+ },
+ {
+  "word": "she",
+  "start": 16.071,
+  "end": 16.223
+ },
+ {
+  "word": "struck",
+  "start": 16.263,
+  "end": 16.529
+ },
+ {
+  "word": "Vanderbilt",
+  "start": 16.569,
+  "end": 16.988
+ },
+ {
+  "word": "Reef",
+  "start": 17.028,
+  "end": 17.218
+ },
+ {
+  "word": "at",
+  "start": 17.258,
+  "end": 17.372
+ },
+ {
+  "word": "about",
+  "start": 17.412,
+  "end": 17.64
+ },
+ {
+  "word": "eleven",
+  "start": 17.68,
+  "end": 17.946
+ },
+ {
+  "word": "knots",
+  "start": 17.986,
+  "end": 18.214
+ },
+ {
+  "word": "and",
+  "start": 18.254,
+  "end": 18.406
+ },
+ {
+  "word": "stopped",
+  "start": 18.446,
+  "end": 18.75
+ },
+ {
+  "word": "hard.",
+  "start": 18.79,
+  "end": 19.018
+ },
+ {
+  "word": "She",
+  "start": 19.018,
+  "end": 19.182
+ },
+ {
+  "word": "was",
+  "start": 19.222,
+  "end": 19.386
+ },
+ {
+  "word": "not",
+  "start": 19.426,
+  "end": 19.591
+ },
+ {
+  "word": "sinking,",
+  "start": 19.631,
+  "end": 20.001
+ },
+ {
+  "word": "so",
+  "start": 20.041,
+  "end": 20.164
+ },
+ {
+  "word": "Captain",
+  "start": 20.204,
+  "end": 20.533
+ },
+ {
+  "word": "Leonard",
+  "start": 20.573,
+  "end": 20.902
+ },
+ {
+  "word": "Locke",
+  "start": 20.942,
+  "end": 21.188
+ },
+ {
+  "word": "kept",
+  "start": 21.228,
+  "end": 21.434
+ },
+ {
+  "word": "everyone",
+  "start": 21.474,
+  "end": 21.844
+ },
+ {
+  "word": "aboard,",
+  "start": 21.884,
+  "end": 22.213
+ },
+ {
+  "word": "judging",
+  "start": 22.253,
+  "end": 22.582
+ },
+ {
+  "word": "lifeboats",
+  "start": 22.622,
+  "end": 23.033
+ },
+ {
+  "word": "too",
+  "start": 23.073,
+  "end": 23.237
+ },
+ {
+  "word": "dangerous",
+  "start": 23.277,
+  "end": 23.688
+ },
+ {
+  "word": "in",
+  "start": 23.728,
+  "end": 23.851
+ },
+ {
+  "word": "heavy",
+  "start": 23.891,
+  "end": 24.138
+ },
+ {
+  "word": "seas.",
+  "start": 24.178,
+  "end": 24.425
+ },
+ {
+  "word": "Rescue",
+  "start": 24.425,
+  "end": 24.718
+ },
+ {
+  "word": "vessels",
+  "start": 24.758,
+  "end": 25.094
+ },
+ {
+  "word": "gathered,",
+  "start": 25.134,
+  "end": 25.553
+ },
+ {
+  "word": "including",
+  "start": 25.593,
+  "end": 26.012
+ },
+ {
+  "word": "the",
+  "start": 26.052,
+  "end": 26.22
+ },
+ {
+  "word": "lighthouse",
+  "start": 26.26,
+  "end": 26.721
+ },
+ {
+  "word": "tender",
+  "start": 26.761,
+  "end": 27.055
+ },
+ {
+  "word": "Cedar,",
+  "start": 27.095,
+  "end": 27.388
+ },
+ {
+  "word": "and",
+  "start": 27.428,
+  "end": 27.596
+ },
+ {
+  "word": "waited",
+  "start": 27.636,
+  "end": 27.93
+ },
+ {
+  "word": "through",
+  "start": 27.97,
+  "end": 28.305
+ },
+ {
+  "word": "the",
+  "start": 28.345,
+  "end": 28.513
+ },
+ {
+  "word": "storm",
+  "start": 28.553,
+  "end": 28.805
+ },
+ {
+  "word": "for",
+  "start": 28.845,
+  "end": 29.012
+ },
+ {
+  "word": "a",
+  "start": 29.052,
+  "end": 29.136
+ },
+ {
+  "word": "safer",
+  "start": 29.176,
+  "end": 29.428
+ },
+ {
+  "word": "moment.",
+  "start": 29.468,
+  "end": 29.803
+ },
+ {
+  "word": "Luckily,",
+  "start": 29.803,
+  "end": 30.149
+ },
+ {
+  "word": "the",
+  "start": 30.189,
+  "end": 30.343
+ },
+ {
+  "word": "reef",
+  "start": 30.383,
+  "end": 30.576
+ },
+ {
+  "word": "held",
+  "start": 30.616,
+  "end": 30.808
+ },
+ {
+  "word": "her",
+  "start": 30.848,
+  "end": 31.002
+ },
+ {
+  "word": "upright",
+  "start": 31.042,
+  "end": 31.349
+ },
+ {
+  "word": "and",
+  "start": 31.389,
+  "end": 31.543
+ },
+ {
+  "word": "her",
+  "start": 31.583,
+  "end": 31.737
+ },
+ {
+  "word": "wireless",
+  "start": 31.777,
+  "end": 32.123
+ },
+ {
+  "word": "still",
+  "start": 32.163,
+  "end": 32.394
+ },
+ {
+  "word": "worked.",
+  "start": 32.434,
+  "end": 32.742
+ },
+ {
+  "word": "Unluckily,",
+  "start": 32.742,
+  "end": 33.244
+ },
+ {
+  "word": "every",
+  "start": 33.284,
+  "end": 33.559
+ },
+ {
+  "word": "hour",
+  "start": 33.599,
+  "end": 33.827
+ },
+ {
+  "word": "of",
+  "start": 33.867,
+  "end": 34.004
+ },
+ {
+  "word": "wind",
+  "start": 34.044,
+  "end": 34.272
+ },
+ {
+  "word": "and",
+  "start": 34.312,
+  "end": 34.495
+ },
+ {
+  "word": "tide",
+  "start": 34.535,
+  "end": 34.764
+ },
+ {
+  "word": "was",
+  "start": 34.804,
+  "end": 34.986
+ },
+ {
+  "word": "tearing",
+  "start": 35.026,
+  "end": 35.392
+ },
+ {
+  "word": "at",
+  "start": 35.432,
+  "end": 35.569
+ },
+ {
+  "word": "her",
+  "start": 35.609,
+  "end": 35.792
+ },
+ {
+  "word": "hull.",
+  "start": 35.832,
+  "end": 36.106
+ },
+ {
+  "word": "It",
+  "start": 36.106,
+  "end": 36.253
+ },
+ {
+  "word": "was",
+  "start": 36.293,
+  "end": 36.489
+ },
+ {
+  "word": "like",
+  "start": 36.529,
+  "end": 36.774
+ },
+ {
+  "word": "a",
+  "start": 36.814,
+  "end": 36.911
+ },
+ {
+  "word": "toy",
+  "start": 36.951,
+  "end": 37.147
+ },
+ {
+  "word": "boat",
+  "start": 37.187,
+  "end": 37.432
+ },
+ {
+  "word": "balanced",
+  "start": 37.472,
+  "end": 37.913
+ },
+ {
+  "word": "on",
+  "start": 37.953,
+  "end": 38.1
+ },
+ {
+  "word": "a",
+  "start": 38.14,
+  "end": 38.238
+ },
+ {
+  "word": "rock",
+  "start": 38.278,
+  "end": 38.523
+ },
+ {
+  "word": "in",
+  "start": 38.563,
+  "end": 38.709
+ },
+ {
+  "word": "a",
+  "start": 38.749,
+  "end": 38.847
+ },
+ {
+  "word": "bathtub.",
+  "start": 38.887,
+  "end": 39.328
+ },
+ {
+  "word": "It",
+  "start": 39.328,
+  "end": 39.474
+ },
+ {
+  "word": "looks",
+  "start": 39.514,
+  "end": 39.805
+ },
+ {
+  "word": "safe",
+  "start": 39.845,
+  "end": 40.088
+ },
+ {
+  "word": "while",
+  "start": 40.128,
+  "end": 40.42
+ },
+ {
+  "word": "still,",
+  "start": 40.46,
+  "end": 40.8
+ },
+ {
+  "word": "until",
+  "start": 40.84,
+  "end": 41.132
+ },
+ {
+  "word": "one",
+  "start": 41.172,
+  "end": 41.366
+ },
+ {
+  "word": "wave",
+  "start": 41.406,
+  "end": 41.649
+ },
+ {
+  "word": "lifts",
+  "start": 41.689,
+  "end": 41.981
+ },
+ {
+  "word": "it",
+  "start": 42.021,
+  "end": 42.166
+ },
+ {
+  "word": "sideways.",
+  "start": 42.206,
+  "end": 42.692
+ },
+ {
+  "word": "On",
+  "start": 42.692,
+  "end": 42.818
+ },
+ {
+  "word": "the",
+  "start": 42.858,
+  "end": 43.026
+ },
+ {
+  "word": "twenty-fifth,",
+  "start": 43.066,
+  "end": 43.653
+ },
+ {
+  "word": "the",
+  "start": 43.693,
+  "end": 43.861
+ },
+ {
+  "word": "storm",
+  "start": 43.901,
+  "end": 44.153
+ },
+ {
+  "word": "lifted",
+  "start": 44.193,
+  "end": 44.486
+ },
+ {
+  "word": "Princess",
+  "start": 44.526,
+  "end": 44.904
+ },
+ {
+  "word": "Sophia",
+  "start": 44.944,
+  "end": 45.238
+ },
+ {
+  "word": "off",
+  "start": 45.278,
+  "end": 45.445
+ },
+ {
+  "word": "the",
+  "start": 45.485,
+  "end": 45.653
+ },
+ {
+  "word": "reef,",
+  "start": 45.693,
+  "end": 45.945
+ },
+ {
+  "word": "and",
+  "start": 45.985,
+  "end": 46.153
+ },
+ {
+  "word": "she",
+  "start": 46.193,
+  "end": 46.361
+ },
+ {
+  "word": "sank.",
+  "start": 46.401,
+  "end": 46.652
+ },
+ {
+  "word": "All",
+  "start": 46.652,
+  "end": 46.809
+ },
+ {
+  "word": "three",
+  "start": 46.849,
+  "end": 47.083
+ },
+ {
+  "word": "hundred",
+  "start": 47.123,
+  "end": 47.436
+ },
+ {
+  "word": "and",
+  "start": 47.476,
+  "end": 47.632
+ },
+ {
+  "word": "forty-three",
+  "start": 47.672,
+  "end": 48.141
+ },
+ {
+  "word": "people",
+  "start": 48.181,
+  "end": 48.455
+ },
+ {
+  "word": "aboard",
+  "start": 48.495,
+  "end": 48.769
+ },
+ {
+  "word": "were",
+  "start": 48.809,
+  "end": 49.004
+ },
+ {
+  "word": "lost.",
+  "start": 49.044,
+  "end": 49.279
+ },
+ {
+  "word": "Afterwards,",
+  "start": 49.279,
+  "end": 49.751
+ },
+ {
+  "word": "a",
+  "start": 49.791,
+  "end": 49.869
+ },
+ {
+  "word": "light",
+  "start": 49.909,
+  "end": 50.145
+ },
+ {
+  "word": "was",
+  "start": 50.185,
+  "end": 50.342
+ },
+ {
+  "word": "finally",
+  "start": 50.382,
+  "end": 50.697
+ },
+ {
+  "word": "placed",
+  "start": 50.737,
+  "end": 51.012
+ },
+ {
+  "word": "on",
+  "start": 51.052,
+  "end": 51.17
+ },
+ {
+  "word": "Vanderbilt",
+  "start": 51.21,
+  "end": 51.643
+ },
+ {
+  "word": "Reef,",
+  "start": 51.683,
+  "end": 51.919
+ },
+ {
+  "word": "the",
+  "start": 51.959,
+  "end": 52.116
+ },
+ {
+  "word": "warning",
+  "start": 52.156,
+  "end": 52.471
+ },
+ {
+  "word": "sailors",
+  "start": 52.511,
+  "end": 52.825
+ },
+ {
+  "word": "had",
+  "start": 52.865,
+  "end": 53.023
+ },
+ {
+  "word": "requested",
+  "start": 53.063,
+  "end": 53.456
+ },
+ {
+  "word": "before",
+  "start": 53.496,
+  "end": 53.771
+ },
+ {
+  "word": "the",
+  "start": 53.811,
+  "end": 53.969
+ },
+ {
+  "word": "disaster.",
+  "start": 54.009,
+  "end": 54.402
+ },
+ {
+  "word": "The",
+  "start": 54.402,
+  "end": 54.568
+ },
+ {
+  "word": "next",
+  "start": 54.608,
+  "end": 54.816
+ },
+ {
+  "word": "morning,",
+  "start": 54.856,
+  "end": 55.23
+ },
+ {
+  "word": "only",
+  "start": 55.27,
+  "end": 55.478
+ },
+ {
+  "word": "her",
+  "start": 55.518,
+  "end": 55.684
+ },
+ {
+  "word": "foremast",
+  "start": 55.724,
+  "end": 56.098
+ },
+ {
+  "word": "showed",
+  "start": 56.138,
+  "end": 56.429
+ },
+ {
+  "word": "above",
+  "start": 56.469,
+  "end": 56.718
+ },
+ {
+  "word": "the",
+  "start": 56.758,
+  "end": 56.924
+ },
+ {
+  "word": "water.",
+  "start": 56.964,
+  "end": 57.255
+ },
+ {
+  "word": "Days",
+  "start": 57.255,
+  "end": 57.497
+ },
+ {
+  "word": "later,",
+  "start": 57.537,
+  "end": 57.876
+ },
+ {
+  "word": "one",
+  "start": 57.916,
+  "end": 58.109
+ },
+ {
+  "word": "small",
+  "start": 58.149,
+  "end": 58.439
+ },
+ {
+  "word": "dog",
+  "start": 58.479,
+  "end": 58.672
+ },
+ {
+  "word": "reached",
+  "start": 58.712,
+  "end": 59.099
+ },
+ {
+  "word": "shore",
+  "start": 59.139,
+  "end": 59.429
+ },
+ {
+  "word": "alive,",
+  "start": 59.469,
+  "end": 59.808
+ },
+ {
+  "word": "her",
+  "start": 59.848,
+  "end": 60.041
+ },
+ {
+  "word": "sole",
+  "start": 60.081,
+  "end": 60.323
+ },
+ {
+  "word": "survivor.",
+  "start": 60.363,
+  "end": 60.846
+ }
+]

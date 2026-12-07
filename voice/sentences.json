@@ -1,0 +1,112 @@
+{
+ "full_duration": 60.846417,
+ "sentence_sum_raw": 63.540667,
+ "scale": 0.9575980214372003,
+ "sentences": [
+  {
+   "sentence": "For forty hours, rescue ships watched the Princess Sophia nearby, but the sea would not let them reach her.",
+   "start": 0.0,
+   "end": 5.067,
+   "duration": 5.067,
+   "words": 19
+  },
+  {
+   "sentence": "On the twenty-third of October, nineteen eighteen, she left Skagway, Alaska, three hours late, carrying miners, families, and crew south before winter.",
+   "start": 5.067,
+   "end": 12.488,
+   "duration": 7.422,
+   "words": 22
+  },
+  {
+   "sentence": "Snow blinded the Lynn Canal.",
+   "start": 12.488,
+   "end": 14.575,
+   "duration": 2.087,
+   "words": 5
+  },
+  {
+   "sentence": "Off course by more than a mile, she struck Vanderbilt Reef at about eleven knots and stopped hard.",
+   "start": 14.575,
+   "end": 19.018,
+   "duration": 4.442,
+   "words": 18
+  },
+  {
+   "sentence": "She was not sinking, so Captain Leonard Locke kept everyone aboard, judging lifeboats too dangerous in heavy seas.",
+   "start": 19.018,
+   "end": 24.425,
+   "duration": 5.407,
+   "words": 18
+  },
+  {
+   "sentence": "Rescue vessels gathered, including the lighthouse tender Cedar, and waited through the storm for a safer moment.",
+   "start": 24.425,
+   "end": 29.803,
+   "duration": 5.379,
+   "words": 17
+  },
+  {
+   "sentence": "Luckily, the reef held her upright and her wireless still worked.",
+   "start": 29.803,
+   "end": 32.742,
+   "duration": 2.939,
+   "words": 11
+  },
+  {
+   "sentence": "Unluckily, every hour of wind and tide was tearing at her hull.",
+   "start": 32.742,
+   "end": 36.106,
+   "duration": 3.364,
+   "words": 12
+  },
+  {
+   "sentence": "It was like a toy boat balanced on a rock in a bathtub.",
+   "start": 36.106,
+   "end": 39.328,
+   "duration": 3.222,
+   "words": 13
+  },
+  {
+   "sentence": "It looks safe while still, until one wave lifts it sideways.",
+   "start": 39.328,
+   "end": 42.692,
+   "duration": 3.364,
+   "words": 11
+  },
+  {
+   "sentence": "On the twenty-fifth, the storm lifted Princess Sophia off the reef, and she sank.",
+   "start": 42.692,
+   "end": 46.652,
+   "duration": 3.96,
+   "words": 14
+  },
+  {
+   "sentence": "All three hundred and forty-three people aboard were lost.",
+   "start": 46.652,
+   "end": 49.279,
+   "duration": 2.626,
+   "words": 9
+  },
+  {
+   "sentence": "Afterwards, a light was finally placed on Vanderbilt Reef, the warning sailors had requested before the disaster.",
+   "start": 49.279,
+   "end": 54.402,
+   "duration": 5.123,
+   "words": 17
+  },
+  {
+   "sentence": "The next morning, only her foremast showed above the water.",
+   "start": 54.402,
+   "end": 57.255,
+   "duration": 2.853,
+   "words": 10
+  },
+  {
+   "sentence": "Days later, one small dog reached shore alive, her sole survivor.",
+   "start": 57.255,
+   "end": 60.846,
+   "duration": 3.591,
+   "words": 11
+  }
+ ]
+}
