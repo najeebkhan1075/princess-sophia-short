@@ -1,0 +1,110 @@
+name: Render Princess Sophia (2K)
+on:
+  workflow_dispatch:
+
+jobs:
+  render-chunks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: "00", start: 0,    end: 91 }
+          - { name: "01", start: 92,   end: 183 }
+          - { name: "02", start: 184,  end: 275 }
+          - { name: "03", start: 276,  end: 367 }
+          - { name: "04", start: 368,  end: 459 }
+          - { name: "05", start: 460,  end: 550 }
+          - { name: "06", start: 551,  end: 641 }
+          - { name: "07", start: 642,  end: 732 }
+          - { name: "08", start: 733,  end: 823 }
+          - { name: "09", start: 824,  end: 914 }
+          - { name: "10", start: 915,  end: 1005 }
+          - { name: "11", start: 1006, end: 1096 }
+          - { name: "12", start: 1097, end: 1187 }
+          - { name: "13", start: 1188, end: 1278 }
+          - { name: "14", start: 1279, end: 1369 }
+          - { name: "15", start: 1370, end: 1460 }
+          - { name: "16", start: 1461, end: 1551 }
+          - { name: "17", start: 1552, end: 1642 }
+          - { name: "18", start: 1643, end: 1733 }
+          - { name: "19", start: 1734, end: 1824 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+          cache-dependency-path: remotion/package-lock.json
+      - name: Install deps
+        working-directory: remotion
+        run: npm ci
+      - name: Cache Chrome Headless Shell
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/remotion
+          key: remotion-chrome-${{ runner.os }}
+      - name: Bundle
+        working-directory: remotion
+        run: node scripts/bundle-only.mjs
+      - name: Render frames ${{ matrix.start }}-${{ matrix.end }}
+        working-directory: remotion
+        env:
+          CHUNK_START: ${{ matrix.start }}
+          CHUNK_END: ${{ matrix.end }}
+          SCALE: "1.333333"
+        run: node scripts/render-frames.mjs
+      - name: Upload chunk frames
+        uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.name }}
+          path: remotion/out/frames
+          retention-days: 3
+          if-no-files-found: error
+
+  stitch:
+    needs: render-chunks
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download all chunk frames
+        uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          path: frames-dl
+          merge-multiple: true
+      - name: Verify frame count
+        run: |
+          ls frames-dl | wc -l
+          ls frames-dl | head
+          ls frames-dl | tail
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Stitch + mux audio (2K)
+        run: |
+          mkdir -p out
+          ffmpeg -y -framerate 30 -i frames-dl/%05d.png -i audio/mix.wav \
+            -map 0:v -map 1:a \
+            -c:v libx264 -pix_fmt yuv420p -r 30 -crf 17 -preset medium \
+            -c:a aac -b:a 192k -shortest \
+            -movflags +faststart out/princess-sophia-video.mp4
+          ffprobe -v error -show_entries stream=width,height,r_frame_rate,codec_name -show_entries format=duration -of default=noprint_wrappers=1 out/princess-sophia-video.mp4
+          ls -lh out/princess-sophia-video.mp4
+      - name: QA stills + loudness
+        run: |
+          mkdir -p out/princess-sophia/qa
+          for t in 3 15 30 45 60; do
+            ffmpeg -y -ss $t -i out/princess-sophia-video.mp4 -frames:v 1 out/princess-sophia/qa/qa-$t.png
+          done
+          ffmpeg -i out/princess-sophia-video.mp4 -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume" || true
+      - name: Upload final video
+        uses: actions/upload-artifact@v4
+        with:
+          name: princess-sophia-final
+          path: |
+            out/princess-sophia-video.mp4
+            out/princess-sophia/qa/*.png
+          retention-days: 14
+          if-no-files-found: error
